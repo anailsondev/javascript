@@ -1,0 +1,77 @@
+{
+  "project_root": "C:\\Users\\anail\\OneDrive\\Documentos\\estudos\\javascript",
+  "review_root": "C:\\Users\\anail\\OneDrive\\Documentos\\estudos\\javascript\\revisão",
+  "originals": [
+    {
+      "path": "aulas-estudadas/script.js",
+      "sha256": "d397e9404cd202cbb8a8f9b2caf8c059651ba23cb949a8b9c463bdb279f5ac41"
+    },
+    {
+      "path": "aulas-estudadas/ex01.html",
+      "sha256": "6ffe3c826018a8bca9c679f3dccf4c70d4809478559a465cec0996bc1db81865"
+    },
+    {
+      "path": "desafio/script.js",
+      "sha256": "6dcc64b9e3f8c87d18a9ba9d2c52df8db28bc5e246f78ab483b8cb3315a4b287"
+    },
+    {
+      "path": "desafio/index.html",
+      "sha256": "3dece14bd030754f7ebc32906195a2e407863e8bdeda173552541df9af7cb255"
+    },
+    {
+      "path": "revisoes-concluidas/script.js",
+      "sha256": "90bf0f33da2b659c143e0a89fb3723c4bcea70589d61655e04569f94decedcc2"
+    },
+    {
+      "path": "revisoes-concluidas/index.html",
+      "sha256": "6f93cb25ed81accfb99ee53d15308daa60a662f1a4445178e88bba822ee9b702"
+    }
+  ],
+  "revisao_09_seletores": {
+    "encontrados_em_marcacao_html_ativa": [],
+    "encontrados_somente_dentro_de_comentarios_html": [
+      {
+        "seletor": "#titulo",
+        "tags_e_atributos_encontrados": [
+          "<h1 id=\"titulo\">"
+        ]
+      },
+      {
+        "seletor": "#resultado",
+        "tags_e_atributos_encontrados": [
+          "<div id=\"resultado\">"
+        ]
+      },
+      {
+        "seletor": "p",
+        "tags_e_atributos_encontrados": [
+          "<p id=\"usuario\">",
+          "<p class=\"produto\">",
+          "<p class=\"produto\">",
+          "<p class=\"produto\">"
+        ]
+      },
+      {
+        "seletor": "[name=\"usuario\"]",
+        "tags_e_atributos_encontrados": [
+          "<input type=\"text\" name=\"usuario\" id=\"\">"
+        ]
+      },
+      {
+        "seletor": ".produto",
+        "tags_e_atributos_encontrados": [
+          "<p class=\"produto\">",
+          "<p class=\"produto\">",
+          "<p class=\"produto\">"
+        ]
+      }
+    ],
+    "sem_correspondencia_no_html_original": []
+  },
+  "aula_10_tx1": {
+    "javascript_referencia_id_tx1": true,
+    "elementos_encontrados_no_html_original": [],
+    "elemento_adicionado": false,
+    "observacao": "Nenhum elemento id=tx1 foi encontrado no HTML original; nenhum elemento foi criado."
+  }
+}
