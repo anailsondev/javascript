@@ -3,43 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Aula 10 — Eventos e entrada de texto</title>
+    <script src="eventos-e-entrada-de-texto.js" defer></script>
 </head>
 <body>
-    <h1 id="titulo">Minha página</h1>
-    <input type="text" name="nome" id="nome" placeholder="Digite seu nome">
-    <p id="resultado">Seu nome aparecerá aqui.</p>
-    <button id="botao">Limpar</button>
+    <main>
+        <h1>Aula 10 — Eventos e entrada de texto</h1>
 
-    <!-- aula 10
-    <input type="text" name="texto" id="texto" placeholder="Digite seu nome">
-    -->
-    <!--<p id="resultado"></p>-->
+        <section>
+            <h2>Evento de clique</h2>
+            <button id="botaoClique" type="button">Clique aqui</button>
+            <p id="mensagemClique">Aguardando clique...</p>
+        </section>
 
-    <!-- Aula 10
-    <p id="texto">Pause o mouse sobre mim!</p>
+        <section>
+            <h2>Eventos do mouse</h2>
+            <p id="textoMouse">Passe o mouse sobre este texto.</p>
+        </section>
 
-    <button id="botao">Clique aqui</button>
-    <p id="mensagem">Aguardando clique...</p>
-    -->
+        <section>
+            <h2>Entrada de texto</h2>
+            <label for="campoEntrada">Digite algo:</label>
+            <input type="text" id="campoEntrada">
+            <p id="resultadoEntrada">O texto aparecerá aqui.</p>
+        </section>
 
-    <!-- Aula 09
-    <h1 id="titulo">Olá, mundo!</h1>
-    <p class="texto">Estou estudando JavaScript</p>
+        <section>
+            <h2>Eventos do teclado</h2>
+            <label for="campoTeclado">Digite para testar as teclas:</label>
+            <input type="text" id="campoTeclado">
+        </section>
 
-    <script>
-        let n1 = Number(window.prompt("Qual o preço do produto?"))
-        let n2 = Number(window.prompt("Qual é a quantidade?"))
-        let t = n1 * n2
-        window.alert(`O valor total deu: ${t}`)
-    </script>
-
-    Aula 09
-    <p class="texto">Primeiro</p>
-    <p class="texto">Segundo</p>
-    <p class="texto">Terceiro</p>
-    -->
-
-    <script src="eventos-e-entrada-de-texto.js"></script>
+        <section>
+            <h2>Mostrar e limpar nome</h2>
+            <label for="nome">Seu nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+            <button id="botaoLimpar" type="button">Limpar</button>
+            <p id="resultado">Seu nome aparecerá aqui.</p>
+        </section>
+    </main>
 </body>
 </html>
