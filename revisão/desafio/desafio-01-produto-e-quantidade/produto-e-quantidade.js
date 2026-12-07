@@ -1,22 +1,22 @@
 // ============================================================
-// DESAFIO 01 | EXEMPLO 01
-// Descricao: solicita produto, preco e quantidade e exibe os dados.
+// DESAFIO 01 — PRODUTO E QUANTIDADE
+// Conteúdo: prompt(), conversão para número e alert().
 // ============================================================
 
-/*window.alert("Seja Bem-Vindo!")
-const produto = window.prompt("Qual o nome do produto?")
-let preco = Number(window.prompt("Qual é o preço?"))
-let unidade = Number(window.prompt("Quantas unidades são?"))
+// EXEMPLO 01 — Solicitar dados de um produto
+// Objetivo: receber nome, preço e quantidade e exibir as informações.
 
+/*
+const produto = window.prompt("Qual é o nome do produto?")
+const preco = Number(window.prompt("Qual é o preço?"))
+const quantidade = Number(window.prompt("Quantas unidades são?"))
 
+window.alert(`
+Produto: ${produto}
+Preço: R$ ${preco}
+Quantidade: ${quantidade}
+`)
 
-window.alert(` 
-    ${produto}  
-    ${preco}   
-    ${unidade}
-    `)
 console.log(typeof preco)
-console.log(typeof unidade)*/  
-
-
-// ============================================================
+console.log(typeof quantidade)
+*/
