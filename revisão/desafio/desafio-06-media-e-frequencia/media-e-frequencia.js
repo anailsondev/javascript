@@ -1,21 +1,27 @@
-// DESAFIO 06 | EXEMPLO 01
-// Descricao: calcula media e verifica aprovacao com frequencia minima.
+// ============================================================
+// DESAFIO 06 — MÉDIA E FREQUÊNCIA
+// Conteúdo: entrada de dados, média aritmética e operador &&.
 // ============================================================
 
+// EXEMPLO 01 — Calcular média e verificar aprovação
+// Objetivo: calcular a média de duas notas e verificar se a
+// frequência é de pelo menos 75%.
 
-        /*let nome = window.prompt("Qual seu nome?")
-        let n1 = Number(window.prompt("Qual sua primeira nota?"))
-        let n2 = Number(window.prompt("Qual sua segunda nota?"))
-        let f = Number(window.prompt("Qual sua frequência na escola?"))
-         
-        let m = (n1 + n2) / 2
-        let v = m >= 7 && f >= 75 ? "APROVADO" : "REPROVADO"
+/*
+const nome = window.prompt("Qual é o seu nome?")
+const nota1 = Number(window.prompt("Qual é a primeira nota?"))
+const nota2 = Number(window.prompt("Qual é a segunda nota?"))
+const frequencia = Number(window.prompt("Qual é a sua frequência na escola?"))
 
-        window.alert(`
-            Nome: ${nome}
-            Média: ${m} 
-            Frenquência: ${f} 
-            Situação: ${v}`)*/
+const media = (nota1 + nota2) / 2
+const situacao = media >= 7 && frequencia >= 75
+    ? "Aprovado"
+    : "Reprovado"
 
-
-// ============================================================
+window.alert(`
+Nome: ${nome}
+Média: ${media.toFixed(1)}
+Frequência: ${frequencia}%
+Situação: ${situacao}
+`)
+*/
