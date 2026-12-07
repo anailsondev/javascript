@@ -1,77 +1,93 @@
-// AULA 11 — Condicionais if, else if e else
-// Exemplos: verificar idade, aprovação, classificação e preço.
-// O último exemplo fica ativo e aparece no console.
+// ============================================================
+// AULA 11 — CONDICIONAIS
+// Conteúdo: if, else if e else.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Usa if/else para informar maioridade ou menoridade.
+// EXEMPLO 01 — Verificar maioridade
+// Objetivo: identificar se a pessoa é maior ou menor de idade.
 
-/*let idade = 20
-        if(idade >= 18){
-            console.log("Maior de idade!")
-        } else {
-            console.log("Menor de idade!")
-        }*/
+/*
+const idade = 20
 
-// EXEMPLO 02
-// Descricao: Usa if/else para aprovar ou reprovar pela nota.
+if (idade >= 18) {
+    console.log("Maior de idade!")
+} else {
+    console.log("Menor de idade!")
+}
+*/
 
-/*let nota = 5
-        if(nota >= 7){
-            console.log("Aprovado!")
-        } else {
-            console.log("Reprovado!")
-        }*/
+// EXEMPLO 02 — Aprovação por nota
+// Objetivo: verificar se a nota atingiu o mínimo para aprovação.
 
-// EXEMPLO 03
-// Descricao: Classifica a nota como excelente, aprovada ou reprovada.
+/*
+const nota = 5
 
-/*let nota = 5
-        if(nota >= 9){
-            console.log("Excelente!")
-        } else if(nota >= 7) {
-            console.log("Aprovado!")
-            
-        } else{
-            console.log("Reprovado!")
-        }*/
-
-// EXEMPLO 04
-// Descricao: Classifica a pessoa por faixa etaria.
-
-/*let idade = 10
-      if(idade < 12){
-        console.log("Criança")
-      }else if(idade < 18){
-        console.log("Adolescente")
-      }else{
-        console.log("Adulto")
-      }*/
-
-// EXEMPLO 05
-// Descricao: Classifica o preco como caro, medio ou barato.
-
-/*let preco = 150 
-    if(preco > 200){
-        console.log("Caro")
-    }else if(preco >= 100){
-        console.log("Preço médio")
-    }else{
-        console.log("Barato")
-    }*/
-
-// EXEMPLO 06
-// Descricao: classifica a nota e mostra o nome e a nota do aluno no console.
-
-/*let nome = "Anailson"
-let nota = 8
-if(nota >= 9){
-    console.log("Excelente!")
-}else if(nota >= 7){
+if (nota >= 7) {
     console.log("Aprovado!")
-}else{
+} else {
     console.log("Reprovado!")
 }
-console.log(`Aluno: ${nome} | Nota: ${nota}`)*/
+*/
 
+// EXEMPLO 03 — Classificar uma nota
+// Objetivo: apresentar uma mensagem conforme a nota obtida.
 
+/*
+const nota = 8
+
+if (nota >= 9) {
+    console.log("Excelente!")
+} else if (nota >= 7) {
+    console.log("Aprovado!")
+} else {
+    console.log("Reprovado!")
+}
+*/
+
+// EXEMPLO 04 — Classificar faixa etária
+// Objetivo: classificar a pessoa de acordo com a idade.
+
+/*
+const idade = 15
+
+if (idade < 12) {
+    console.log("Criança")
+} else if (idade < 18) {
+    console.log("Adolescente")
+} else {
+    console.log("Adulto")
+}
+*/
+
+// EXEMPLO 05 — Classificar preço
+// Objetivo: indicar se o preço é barato, médio ou caro.
+
+/*
+const preco = 150
+
+if (preco > 200) {
+    console.log("Caro")
+} else if (preco >= 100) {
+    console.log("Preço médio")
+} else {
+    console.log("Barato")
+}
+*/
+
+// EXEMPLO 06 — Exibir dados do aluno e sua situação
+// Objetivo: combinar variáveis e condicionais.
+
+/*
+const nome = "Anailson"
+const nota = 8
+
+if (nota >= 9) {
+    console.log("Excelente!")
+} else if (nota >= 7) {
+    console.log("Aprovado!")
+} else {
+    console.log("Reprovado!")
+}
+
+console.log(`Aluno: ${nome} | Nota: ${nota}`)
+*/
