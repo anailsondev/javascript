@@ -1,29 +1,34 @@
-      //DESAFIO 12
+// ============================================================
+// DESAFIO 12 — CLASSIFICAÇÃO DE ESTOQUE
+// Conteúdo: entrada de dados e condicionais if / else if / else.
+// ============================================================
 
+// EXEMPLO 01 — Classificar quantidade em estoque
+// Objetivo: identificar produto esgotado, estoque baixo ou normal.
+// Observação: o exercício original não definiu um limite para
+// "estoque alto"; por isso, não foi criada uma faixa sem regra.
 
-/*let nome = window.prompt("Qual o nome do produto?")
+/*
+const nome = window.prompt("Qual é o nome do produto?")
+const preco = Number(window.prompt("Qual é o preço do produto?"))
+const quantidade = Number(window.prompt("Qual é a quantidade no estoque?"))
 
-let preco = Number(window.prompt("Qual o preço do produto?"))
+let classificacao = ""
 
-let quantidade = Number(window.prompt("Qual a quantidades no estoque?"))
-
-let estoque = ""
-
-if (quantidade === 0){
-    estoque = "Produto esgotado"
-
-} else if (quantidade < 5){
-    estoque = "Estoque baixo"
-}else if {
-    estoque = "Estoque normal"
-}else {
-    estoque = "Estoque alto"
+if (quantidade === 0) {
+    classificacao = "Produto esgotado"
+} else if (quantidade > 0 && quantidade < 5) {
+    classificacao = "Estoque baixo"
+} else if (quantidade >= 5) {
+    classificacao = "Estoque normal"
+} else {
+    classificacao = "Quantidade inválida"
 }
 
 window.alert(`
-    Nome: ${nome}
-    Preço: R$ ${preco}
-    Quantidade: ${quantidade}
-    Classificação: ${estoque}`)*/
-
-
+Nome: ${nome}
+Preço: R$ ${preco.toFixed(2)}
+Quantidade: ${quantidade}
+Classificação: ${classificacao}
+`)
+*/
