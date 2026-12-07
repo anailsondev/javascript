@@ -1,79 +1,111 @@
-// AULA 10 — Eventos: clique, mouse e teclado; entrada de texto
-// Exemplos: addEventListener, input, mouseenter, keydown e keyup.
+// ============================================================
+// AULA 10 — EVENTOS E ENTRADA DE TEXTO
+// Conteúdo: addEventListener(), click, mouse, input, keydown e keyup.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Ao clicar no botao, atualiza a mensagem na pagina.
+// EXEMPLO 01 — Evento de clique
+// Objetivo: alterar uma mensagem ao clicar no botão.
 
-/*const botao = document.getElementById("botao")
-    const mensagem = document.getElementById("mensagem")
+/*
+const botao = document.getElementById("botaoClique")
+const mensagem = document.getElementById("mensagemClique")
 
+botao.addEventListener("click", function () {
+    mensagem.textContent = "Você clicou no botão!"
+})
+*/
 
-    botao.addEventListener("click", function() {
-        mensagem.textContent = "Você clicou no botão!"
-    })*/
+// EXEMPLO 02 — Eventos do mouse
+// Objetivo: mudar a cor do texto quando o mouse entra e sai.
 
-// EXEMPLO 02
-// Descricao: Muda a cor do texto quando o mouse entra e sai.
+/*
+const textoMouse = document.getElementById("textoMouse")
 
-/* const texto = document.getElementById("texto")
+textoMouse.addEventListener("mouseenter", function () {
+    textoMouse.style.color = "blue"
+})
 
-        texto.addEventListener("mouseenter", function(){
-            texto.style.color = 'blue'
-        })
+textoMouse.addEventListener("mouseout", function () {
+    textoMouse.style.color = "black"
+})
+*/
 
-        texto.addEventListener("mouseout", function(){
-            texto.style.color = 'black'
+// EXEMPLO 03 — Evento input
+// Objetivo: mostrar na página o texto digitado no campo.
 
-        })*/
+/*
+const campoEntrada = document.getElementById("campoEntrada")
+const resultadoEntrada = document.getElementById("resultadoEntrada")
 
-// EXEMPLO 03
-// Descricao: Mostra no resultado o valor digitado no campo.
+campoEntrada.addEventListener("input", function () {
+    resultadoEntrada.textContent = campoEntrada.value
+})
+*/
 
-/*const nome = document.getElementById("tx1")
-        const resultado = document.getElementById("resultado")
+// EXEMPLO 04 — Evento keydown
+// Objetivo: informar quando uma tecla é pressionada no campo.
 
-        nome.addEventListener("input", function(){
-            resultado.textContent = nome.value
-        })*/
+/*
+const campoTeclado = document.getElementById("campoTeclado")
 
-// EXEMPLO 04
-// Descricao: Exibe um alerta quando uma tecla e pressionada.
+campoTeclado.addEventListener("keydown", function () {
+    console.log("Uma tecla foi pressionada!")
+})
+*/
 
-/*const texto = document.getElementById("texto")
+// EXEMPLO 05 — Evento keyup
+// Objetivo: informar quando uma tecla é solta no campo.
 
-            texto.addEventListener("keydown", function(){
-                window.alert("Uma tecla foi pressionada!")
-            })*/
+/*
+const campoTeclado = document.getElementById("campoTeclado")
 
-// EXEMPLO 05
-// Descricao: Exibe um alerta quando uma tecla e solta.
+campoTeclado.addEventListener("keyup", function () {
+    console.log("Uma tecla foi solta!")
+})
+*/
 
-/*const texto = document.getElementById("texto")
+// EXEMPLO 06 — Entrada de texto e botão limpar
+// Objetivo: exibir o nome digitado e limpar o campo e o resultado.
 
-                texto.addEventListener("keyup", function(){
-                    window.alert("Você soltou uma tecla!")
-                })*/
+/*
+const nome = document.getElementById("nome")
+const resultado = document.getElementById("resultado")
+const botaoLimpar = document.getElementById("botaoLimpar")
 
-// EXEMPLO 06
-// Descricao: Mostra o texto digitado; o botao limpa campo e resultado.
+nome.addEventListener("input", function () {
+    resultado.textContent = nome.value
+})
 
-/*const nome = document.getElementById("nome") 
-     const resultado = document.getElementById("resultado") 
+botaoLimpar.addEventListener("click", function () {
+    nome.value = ""
+    resultado.textContent = "Seu nome aparecerá aqui."
+})
+*/
 
-     nome.addEventListener("input", function(){
-        resultado.textContent = nome.value
-     })
+// EXEMPLO 07 — Evento mousemove
+// Objetivo: detectar o movimento do mouse sobre o texto.
 
-     const botao = document.getElementById("botao")
+/*
+const textoMouse = document.getElementById("textoMouse")
 
-     botao.addEventListener("click", function(){
-         nome.value = ""
-     })
+textoMouse.addEventListener("mousemove", function () {
+    console.log("O mouse está se movimentando sobre o texto.")
+})
+*/
 
-     botao.addEventListener("click", function(){
-        resultado.textContent ="Seu nome aparecerá aqui."
-     })*/
+// EXEMPLO 08 — Eventos mousedown e mouseup
+// Objetivo: identificar quando o botão do mouse é pressionado e solto.
 
+/*
+const textoMouse = document.getElementById("textoMouse")
 
-// ============================================================
+textoMouse.addEventListener("mousedown", function () {
+    console.log("Botão do mouse pressionado.")
+})
+
+textoMouse.addEventListener("mouseup", function () {
+    console.log("Botão do mouse solto.")
+})
+*/
+
+// Observação: ative um exemplo por vez para evitar conflitos entre testes.

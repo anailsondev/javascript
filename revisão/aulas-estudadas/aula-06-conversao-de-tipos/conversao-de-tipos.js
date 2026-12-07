@@ -1,49 +1,71 @@
-// AULA 06 — Conversão e tratamento de tipos numéricos
-// Exemplos: Number, String, parseInt e parseFloat.
+// ============================================================
+// AULA 06 — CONVERSÃO DE TIPOS
+// Conteúdo: Number(), String(), parseInt(), parseFloat() e
+// formatação de números.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Converte respostas do prompt para numeros e soma os valores.
+// EXEMPLO 01 — Converter respostas do prompt para números
+// Objetivo: calcular o valor de uma compra.
 
-/*window.alert('Seja Bem-Vindo! ')
-let n1 = Number(Window.prompt("Qual o preço do produto?"))
-let n2 = Number(window.prompt("Qual a quantidade?"))
-let soma = n1 + n2
-window.alert(`O valor total é R$ ${soma}`)*/
+/*
+const preco = Number(window.prompt("Qual é o preço do produto?"))
+const quantidade = Number(window.prompt("Quantas unidades são?"))
+const total = preco * quantidade
 
-// EXEMPLO 02
-// Descricao: Converte o preco para texto e consulta o tipo resultante.
+window.alert(`O valor total é R$ ${total}`)
+*/
 
-/*let preco = 50
-let texto = String(preco)
-console.log(typeof texto)*/
+// EXEMPLO 02 — Converter um número para texto
+// Objetivo: transformar um valor numérico em string.
 
-// EXEMPLO 03
-// Descricao: Converte o preco para inteiro, sem casas decimais.
+/*
+const preco = 50
+const precoTexto = String(preco)
 
-/*let preco = Number.parseInt(49.90)
-console.log(preco) 
-console.log(typeof preco)*/
+console.log(precoTexto)
+console.log(typeof precoTexto)
+*/
 
-// EXEMPLO 04
-// Descricao: Converte o preco para numero decimal.
+// EXEMPLO 03 — Converter para número inteiro
+// Objetivo: utilizar parseInt() para obter a parte inteira.
 
-/*let preco = Number.parseFloat(49.90)
+/*
+const preco = Number.parseInt("49.90")
+
 console.log(preco)
-console.log(typeof preco)*/
+console.log(typeof preco)
+*/
 
-// EXEMPLO 05
-// Descricao: Compara conversoes para texto, inteiro e decimal.
+// EXEMPLO 04 — Converter para número decimal
+// Objetivo: utilizar parseFloat() para manter as casas decimais.
 
-/*let preco = 50
-let texto = String(50)
-console.log(typeof texto)
+/*
+const preco = Number.parseFloat("49.90")
 
-let produto = Number.parseFloat("25.90")
-console.log(produto)
+console.log(preco)
+console.log(typeof preco)
+*/
 
-let cafe = Number.parseInt("39.90")
-console.log(cafe)*/
+// EXEMPLO 05 — Converter um valor decimal informado
+// Objetivo: utilizar parseFloat() para converter o peso digitado.
 
+/*
+const peso = Number.parseFloat(window.prompt("Qual é o peso do produto?"))
+console.log(peso)
+*/
 
-// ============================================================
+// EXEMPLO 06 — Formatar um valor como moeda brasileira
+// Objetivo: utilizar toLocaleString() para exibir reais.
+
+/*
+const total = 129.9
+const totalFormatado = total.toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL"
+})
+
+console.log(`Total da compra: ${totalFormatado}`)
+*/
+
+// Observação: parseInt("39.90") retorna 39, pois descarta
+// a parte decimal. Para preservar as casas decimais, use parseFloat().

@@ -1,13 +1,19 @@
-// DESAFIO 04 | EXEMPLO 01
-// Descricao: permite acesso por idade minima ou autorizacao.
+// ============================================================
+// DESAFIO 04 — ACESSO POR IDADE E AUTORIZAÇÃO
+// Conteúdo: prompt(), confirm(), operador lógico || e ternário.
 // ============================================================
 
-   /*let idade = Number(window.prompt("Qual sua idade?"))
-    let autorizacao = window.confirm("Você possui autorização?")
+// EXEMPLO 01 — Verificar permissão de acesso
+// Objetivo: permitir o acesso quando a pessoa tiver 18 anos ou mais
+// ou quando confirmar que possui autorização.
 
-    let v = idade >= 18 || autorizacao ? "Acesso permitido" : "Acesso negado"
+/*
+const idade = Number(window.prompt("Qual é a sua idade?"))
+const possuiAutorizacao = window.confirm("Você possui autorização?")
 
-    window.alert(v)*/
+const resultado = idade >= 18 || possuiAutorizacao
+    ? "Acesso permitido"
+    : "Acesso negado"
 
-
-// ============================================================
+window.alert(resultado)
+*/

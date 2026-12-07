@@ -1,44 +1,74 @@
-            //  Aula 09
-            // esse código seleciona pelo ID
-           /* let titulo = document.getElementById("titulo")
-            titulo.textContent = "Hello World"
-             
+// ============================================================
+// REVISAO 09 — DOM E SELETORES
+// Conteudo: selecionar elementos HTML e alterar conteudo e estilo.
+// ============================================================
 
-            // esse código seleciona pela tag
-            let p = document.getElementsByTagName("p")
-            p[0].textContent = "Descrição"
-            
+// EXEMPLO 01 — Selecionar pelo ID
+// Objetivo: localizar um elemento pelo atributo id e alterar o texto.
 
-            // esse código seleciona no input name
-            let input = document.getElementsByName("usuario")
-            input[0].value = "JavaScript"
+/*
+const titulo = document.getElementById("titulo")
+titulo.textContent = "Hello World"
+*/
 
+// EXEMPLO 02 — Selecionar pela tag
+// Objetivo: localizar os paragrafos e alterar o primeiro.
 
-            // esse código seleciona pela class
-            let produto = document.getElementsByClassName("produto")
-            produto[0].textContent = "Como vc vai?"
+/*
+const paragrafos = document.getElementsByTagName("p")
+paragrafos[0].textContent = "Descricao"
+*/
 
-            
-            // esse código seleciona pelo seletor pode ser ID,CLASS e TAG
-            let produto1 = document.querySelector(".produto")
-            produto1.textContent = "JavaScript"
-             
+// EXEMPLO 03 — Selecionar pelo atributo name
+// Objetivo: localizar um campo pelo atributo name e alterar seu valor.
 
-            //esse código seleciona todos elementos que correspondem a um seletor css
-            let produto2 = document.querySelectorAll(".produto")
-            produto2[1].textContent = "Como vai?"
+/*
+const camposUsuario = document.getElementsByName("usuario")
+camposUsuario[0].value = "JavaScript"
+*/
 
+// EXEMPLO 04 — Selecionar pela classe
+// Objetivo: localizar elementos pela classe produto.
 
-            let resultado = document.getElementById("resultado")
+/*
+const produtos = document.getElementsByClassName("produto")
+produtos[0].textContent = "Produto atualizado"
+*/
 
-            resultado.innerHTML = "<strong>Hello World</strong>"
+// EXEMPLO 05 — Utilizar querySelector()
+// Objetivo: selecionar o primeiro elemento que corresponde ao seletor.
 
-            // TextContent ele trabalha com texto dentro do JS
+/*
+const primeiroProduto = document.querySelector(".produto")
+primeiroProduto.textContent = "Selecionado com querySelector()"
+*/
 
-            // InnerHTML ele interpreta a string atribuida ao HTML
+// EXEMPLO 06 — Utilizar querySelectorAll()
+// Objetivo: selecionar todos os elementos e alterar o segundo.
 
-            // os indices começa em [0] que são métodos que retorna uma coleção
+/*
+const listaProdutos = document.querySelectorAll(".produto")
+listaProdutos[1].textContent = "Selecionado com querySelectorAll()"
+*/
 
-            titulo.style.color = "blue"*/
+// EXEMPLO 07 — Utilizar innerHTML
+// Objetivo: inserir uma marcacao HTML dentro do elemento.
 
+/*
+const resultado = document.getElementById("resultado")
+resultado.innerHTML = "<strong>Hello World</strong>"
+*/
 
+// EXEMPLO 08 — Alterar o estilo
+// Objetivo: mudar a cor do titulo usando style.
+
+/*
+const titulo = document.getElementById("titulo")
+titulo.style.color = "blue"
+*/
+
+// CONCEITOS IMPORTANTES
+// textContent trabalha com texto.
+// innerHTML interpreta a marcacao HTML informada.
+// Colecoes retornadas por alguns seletores usam indice inicial 0.
+// Ative um exemplo por vez para comparar os seletores.

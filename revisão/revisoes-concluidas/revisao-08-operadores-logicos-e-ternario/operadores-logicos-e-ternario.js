@@ -1,16 +1,39 @@
-            // AULA 08
+// ============================================================
+// REVISAO 08 — OPERADORES LOGICOS E TERNARIO
+// Conteudo: && (E), || (OU), ! (NAO) e operador ternario.
+// ============================================================
 
+// EXEMPLO 01 — Operadores logicos
+// Objetivo: verificar condicoes usando &&, || e !.
 
-            // Operadores && pra ser verdadeiro ás 2 condição deve ser true já || basta uma condição for true já ! inverte de true pra false de false pra true o operador ternário que ? permite escolher entre 2 condição true e false
+/*
+const idade = 17
+const autorizado = false
+const ativo = true
+const bloqueado = false
 
-            /*let idade = 17
-            let autorizado = false
-            let ativo = true
-            let bloqueado = false
+console.log(idade >= 18 && autorizado)
+console.log(autorizado || ativo)
+console.log(!bloqueado)
+*/
 
-            console.log(idade >= 18 && autorizado)
-            console.log( autorizado || ativo)
-            console.log(! bloqueado)
-            console.log(idade >= 18 && autorizado ? "Acesso permitido" : "Acesso negado")*/
+// EXEMPLO 02 — Operador ternario
+// Objetivo: escolher uma mensagem de acordo com a condicao.
 
+/*
+const idade = 17
+const autorizado = false
 
+const mensagem = idade >= 18 && autorizado
+    ? "Acesso permitido"
+    : "Acesso negado"
+
+console.log(mensagem)
+*/
+
+// CONCEITOS IMPORTANTES
+// && (E): todas as condicoes precisam ser verdadeiras.
+// || (OU): pelo menos uma condicao precisa ser verdadeira.
+// ! (NAO): inverte o valor booleano.
+// Ternario: escolhe um entre dois resultados usando
+// a estrutura condicao ? valorSeVerdadeiro : valorSeFalso.

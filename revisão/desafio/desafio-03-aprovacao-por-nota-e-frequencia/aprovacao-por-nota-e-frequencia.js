@@ -1,13 +1,18 @@
-// DESAFIO 03 | EXEMPLO 01
-// Descricao: aprova com nota minima 7 e frequencia minima 75%.
+// ============================================================
+// DESAFIO 03 — APROVAÇÃO POR NOTA E FREQUÊNCIA
+// Conteúdo: conversão de tipos, operador lógico && e ternário.
 // ============================================================
 
-    /*let nota = Number(window.prompt("Qual sua nota?"))
-    let frenquencia = Number(window.prompt("Qual a porcentagem da sua frequência?"))
+// EXEMPLO 01 — Verificar aprovação
+// Objetivo: aprovar somente quem atingir nota 7 e frequência 75%.
 
-    let n = nota >= 7 && frenquencia >= 75 ? "Aprovado" : "Reprovado"
+/*
+const nota = Number(window.prompt("Qual é a sua nota?"))
+const frequencia = Number(window.prompt("Qual é a porcentagem da sua frequência?"))
 
-    window.alert(n)*/
+const situacao = nota >= 7 && frequencia >= 75
+    ? "Aprovado"
+    : "Reprovado"
 
-
-// ============================================================
+window.alert(situacao)
+*/

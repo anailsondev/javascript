@@ -1,59 +1,61 @@
-    // DESAFIO 13
-    let titulo = document.getElementById("titulo")
-    let nome = document.getElementById("nome")
-    let idade = document.getElementById("idade")
-    let botaocadastrar = document.getElementById("cadastrar")
-    let resultado = document.getElementById("resultado")
-    let contador = 0
+// ============================================================
+// DESAFIO 13 — CADASTRO DE PARTICIPANTES
+// Conteúdo: DOM, eventos, validação, contador e switch.
+// ============================================================
 
-    botaocadastrar.addEventListener("click", cadastrar)
+// EXEMPLO 01 — Cadastrar participantes
+// Objetivo: validar nome e idade, permitir participantes maiores
+// de idade e limitar o cadastro às duas vagas indicadas no exercício.
 
+/*
+const titulo = document.getElementById("titulo")
+const nome = document.getElementById("nome")
+const idade = document.getElementById("idade")
+const botaoCadastrar = document.getElementById("cadastrar")
+const resultado = document.getElementById("resultado")
 
-    function cadastrar(){
-        let nomedigitado = nome.value;
-        let idadedigitada = idade.value;
-        let idadeconvertida = Number.parseInt(idadedigitada)
+let contador = 0
+const limiteCadastros = 2
 
-        if (nomedigitado == ""){
-            resultado.textContent = "Precisa ser preenchido!"
-            return
-        }
+botaoCadastrar.addEventListener("click", cadastrar)
 
-        if (idadeconvertida < 18){
-            resultado.textContent = "Cadastro não pode ser realizado"
-            return
-        }else {
-            resultado.textContent = "Cadastro permitido"
-            contador++     
-            switch (contador){
-                case 1:
-                    resultado.textContent = "Pessoa cadastrada"
-                break
-                case 2:
-                    resultado.textContent = "Segunda pessoa cadastrada"
-                break
-                default:
-                    resultado.textContent = "Limite de pessoas cadastrado"
+function cadastrar() {
+    const nomeDigitado = nome.value.trim()
+    const idadeConvertida = Number(idade.value)
 
-            }
-        }
-
+    if (nomeDigitado === "") {
+        resultado.textContent = "Preencha o nome."
+        return
     }
 
-    titulo.addEventListener("mouseenter", passar)
-
-    function passar() {
-        titulo.textContent = "Cadastro do Anailson DJB"
+    if (!Number.isInteger(idadeConvertida) || idadeConvertida <= 0) {
+        resultado.textContent = "Informe uma idade válida."
+        return
     }
 
-    
+    if (idadeConvertida < 18) {
+        resultado.textContent = "Cadastro não permitido para menores de 18 anos."
+        return
+    }
 
+    if (contador >= limiteCadastros) {
+        resultado.textContent = "Limite de participantes atingido."
+        return
+    }
 
+    contador++
 
+    switch (contador) {
+        case 1:
+            resultado.textContent = `${nomeDigitado} foi a primeira pessoa cadastrada.`
+            break
+        case 2:
+            resultado.textContent = `${nomeDigitado} foi a segunda pessoa cadastrada.`
+            break
+    }
+}
 
-
-
-
-
-
-
+titulo.addEventListener("mouseenter", function () {
+    titulo.textContent = "Cadastro de participantes"
+})
+*/

@@ -1,12 +1,33 @@
-    //AULA 04
+// ============================================================
+// REVISAO 04 — DOCUMENTO E DEFER
+// Conteudo: variaveis, document.title e carregamento de scripts.
+// ============================================================
 
-    /*let mensagem = "Estou aprendendo JavaScript"
-    console.log(mensagem)
-    document.title = "Aula 04 - JavaScript"*/
-    // esse código permite altera o titulo do site sem precisa do HTML
+// EXEMPLO 01 — Criar e exibir uma variavel
+// Objetivo: guardar uma mensagem e mostra-la no console.
 
-    // O atributo DEFER permite que o navegador carregue o arquivo JS e espere a análise do HTML terminar antes de executar o script 
+/*
+const mensagem = "Estou aprendendo JavaScript"
 
-    // Document permite acessar e manipular a página
+console.log(mensagem)
+*/
 
+// EXEMPLO 02 — Alterar o titulo da pagina
+// Objetivo: modificar o texto da tag <title> usando document.title.
 
+/*
+document.title = "Revisao 04 — JavaScript"
+*/
+
+// EXEMPLO 03 — Consultar o titulo atual
+// Objetivo: ler e exibir o titulo atual do documento.
+
+/*
+console.log(document.title)
+*/
+
+// CONCEITOS IMPORTANTES
+// document permite acessar e manipular o documento HTML.
+// O atributo defer permite baixar o arquivo JavaScript sem bloquear
+// a analise do HTML e executar o script depois que o HTML for analisado.
+// Neste arquivo, defer e utilizado na tag <script> do index.html.

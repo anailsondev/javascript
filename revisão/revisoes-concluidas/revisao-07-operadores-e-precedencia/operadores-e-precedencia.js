@@ -1,81 +1,84 @@
-            // Aula 07
+// ============================================================
+// REVISAO 07 — OPERADORES E PRECEDENCIA
+// Conteudo: operadores aritmeticos, incremento, atribuicao,
+// relacionais e ordem de precedencia.
+// ============================================================
 
-            // Operadores aritméticos
-           /* let n1 = 10
+// EXEMPLO 01 — Operadores aritmeticos
+// Objetivo: realizar operacoes matematicas com dois numeros.
 
-            let n2 = 9
+/*
+const n1 = 10
+const n2 = 9
 
-            let soma = n1 + n2
-            let soma1 = n1 * n2
-            let soma2 = n1 - n2
-            let soma3 = n1 / n2
-            let soma4 = n1 % n2
-            let soma5 = n1 ** n2
+console.log("Soma:", n1 + n2)
+console.log("Multiplicacao:", n1 * n2)
+console.log("Subtracao:", n1 - n2)
+console.log("Divisao:", n1 / n2)
+console.log("Resto:", n1 % n2)
+console.log("Potencia:", n1 ** n2)
+*/
 
-            console.log(soma)
-            console.log(soma1)
-            console.log(soma2)
-            console.log(soma3)
-            console.log(soma4)
-            console.log(soma5)
- 
-            // Incremento e descremento
-            let contador = 1
-            contador++
-            console.log(contador)
+// EXEMPLO 02 — Incremento e decremento
+// Objetivo: observar o contador aumentar e diminuir uma unidade.
 
-            let contador1 = 1
-            contador1--
-            console.log(contador1)*/
+/*
+let contador = 1
 
-            // Operadores de atribuição
+contador++
+console.log("Depois do incremento:", contador)
 
-            /*let saldo = 500
-            saldo += 200
-            saldo -= 150
-            saldo *= 2
-            saldo /= 5
+contador--
+console.log("Depois do decremento:", contador)
+*/
 
-            console.log(saldo)*/
+// EXEMPLO 03 — Operadores de atribuicao
+// Objetivo: atualizar o saldo usando atribuicoes compostas.
 
+/*
+let saldo = 500
 
-            // Operadores relacionais
+saldo += 200
+saldo -= 150
+saldo *= 2
+saldo /= 5
 
+console.log(saldo)
+*/
 
-            /*let n1 = 10
-            let n2 = 7
+// EXEMPLO 04 — Operadores relacionais
+// Objetivo: comparar dois numeros e obter resultados booleanos.
 
-            let total = n1 > n2
-            let total1 = n1 < n2
-            let total2 = n1 >= n2
-            let total3 = n1 <= n2
-            let total4 = n1 == n2
-            let total5 = n1 === n2
-            let total6 = n1 != n2
-            let total7 = n1 !== n2
+/*
+const n1 = 10
+const n2 = 7
 
-            console.log(total)
-            console.log(total1)
-            console.log(total2)
-            console.log(total3)
-            console.log(total4)
-            console.log(total5)
-            console.log(total6)
-            console.log(total7)
+console.log(n1 > n2)
+console.log(n1 < n2)
+console.log(n1 >= n2)
+console.log(n1 <= n2)
+console.log(n1 == n2)
+console.log(n1 === n2)
+console.log(n1 != n2)
+console.log(n1 !== n2)
 
-            console.log(10 == "10")
-            console.log(10 === "10")*/
+console.log(10 == "10")
+console.log(10 === "10")
+*/
 
+// EXEMPLO 05 — Ordem de precedencia
+// Objetivo: observar como os parenteses alteram a ordem do calculo.
 
-            // Ordem de precedencia
+/*
+const n1 = 12
+const n2 = 4
+const n3 = 6
 
+const resultado1 = n1 * n2 + n3
+const resultado2 = n1 * (n2 + n3)
 
-            /*let n1 = 12
-            let n2 = 4
-            let n3 = 6
-            let total = n1 * n2 + n3
-            let total1 = n1*(n2 + n3)
-            console.log(total)
-            console.log(total1)*/
+console.log(resultado1)
+console.log(resultado2)
+*/
 
-
+// DICA: use === e !== quando quiser comparar valor e tipo.

@@ -1,53 +1,69 @@
-// AULA 09 — DOM: selecionar e alterar elementos da página
-// Exemplos: texto, estilo, innerHTML e seleção de elementos.
+// ============================================================
+// AULA 09 — DOM: SELEÇÃO E ALTERAÇÃO DE ELEMENTOS
+// Conteúdo: getElementById(), seletores, textContent e innerHTML.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Seleciona o titulo pelo id e altera seu texto.
+// EXEMPLO 01 — Selecionar pelo ID
+// Objetivo: encontrar o título e alterar seu texto.
 
-/*const texto = document.getElementById("titulo");
+/*
+const titulo = document.getElementById("titulo")
+titulo.textContent = "Estou aprendendo DOM!"
+*/
 
-    texto.textContent = "Estou aprendendo DOM!";*/
+// EXEMPLO 02 — Selecionar pela tag
+// Objetivo: encontrar os parágrafos e alterar o primeiro.
 
-// EXEMPLO 02
-// Descricao: Seleciona o primeiro elemento .texto e altera seu conteudo.
+/*
+const paragrafos = document.getElementsByTagName("p")
+paragrafos[0].textContent = "Primeiro parágrafo alterado."
+*/
 
-/*const paragrafo = document.querySelector(".texto");
+// EXEMPLO 03 — Selecionar pelo atributo name
+// Objetivo: encontrar o campo e preencher seu valor.
 
-    paragrafo.textContent = "Aprendendo JavaScript!";*/
+/*
+const campoUsuario = document.getElementsByName("usuario")
+campoUsuario[0].value = "JavaScript"
+*/
 
-// EXEMPLO 03
-// Descricao: Seleciona o segundo elemento .texto e altera seu conteudo.
+// EXEMPLO 04 — Selecionar pela classe
+// Objetivo: encontrar o primeiro elemento com a classe texto.
 
-/*const paragrafo = document.querySelectorAll(".texto")[1]
+/*
+const paragrafosTexto = document.getElementsByClassName("texto")
+paragrafosTexto[0].textContent = "Conteúdo alterado pela classe."
+*/
 
-    paragrafo.textContent = "Aprendendo Dom!"*/
+// EXEMPLO 05 — Utilizar querySelector()
+// Objetivo: selecionar o primeiro elemento que corresponde ao seletor.
 
-// EXEMPLO 04
-// Descricao: Seleciona o titulo e altera sua cor para azul.
+/*
+const primeiroTexto = document.querySelector(".texto")
+primeiroTexto.textContent = "Selecionado com querySelector()."
+*/
 
-/*const cor = document.getElementById("titulo")
+// EXEMPLO 06 — Utilizar querySelectorAll()
+// Objetivo: selecionar todos os elementos e alterar o segundo.
 
-    cor.style.color = 'blue'*/
+/*
+const textos = document.querySelectorAll(".texto")
+textos[1].textContent = "Segundo elemento alterado."
+*/
 
-// EXEMPLO 05
-// Descricao: Insere texto com uma palavra em negrito no titulo.
+// EXEMPLO 07 — Diferença entre textContent e innerHTML
+// Objetivo: comparar texto simples com a interpretação de HTML.
 
-/*const texto = document.getElementById("titulo")
+/*
+const resultado = document.getElementById("resultado")
+resultado.textContent = "Aprendendo DOM!"
+resultado.innerHTML = "Aprendendo <strong>DOM</strong>!"
+*/
 
-    texto.innerHTML = "Estou aprendendo <strong>dom</strong>!."*/
+// EXEMPLO 08 — Alterar o estilo pelo JavaScript
+// Objetivo: modificar a cor do título.
 
-// EXEMPLO 06
-// Descricao: Altera o titulo, o paragrafo e a cor do titulo.
-
-/*const t = document.getElementById("titulo")
-    t.textContent = "Aula 09 concluída!."
-
-    const p = document.querySelector(".texto")
-    p.textContent = "Estou aprendendo dom!"
-     
-    const cor = document.getElementById("titulo")
-    cor.style.color = 'blue'*/
-
-
-// ============================================================
+/*
+const titulo = document.getElementById("titulo")
+titulo.style.color = "blue"
+*/

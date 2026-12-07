@@ -1,42 +1,61 @@
-    // AULA 06
+// ============================================================
+// REVISAO 06 — CONVERSAO E FORMATACAO
+// Conteudo: Number(), parseInt(), parseFloat(), String() e
+// toLocaleString().
+// ============================================================
 
-    /*let produto = window.prompt("Qual o nome produto?")
-    // O Number está sendo utilizado pra converter texto em números
-    let preco = Number(window.prompt("Qual o preço do produto?"))
+// EXEMPLO 01 — Receber dados e calcular uma compra
+// Objetivo: converter as respostas do prompt e calcular o total.
 
-    // o Number.parseInt Converte em números Inteiros
-    let quantidade = Number.parseInt(window.prompt("Qual a quantidade?"))
-    
-    // O Number.parseFloat converte números em decimais
-    let peso = Number.parseFloat(window.prompt("Qual o peso do Produto?"))
+/*
+const produto = window.prompt("Qual e o nome do produto?")
+const preco = Number(window.prompt("Qual e o preco do produto?"))
+const quantidade = Number.parseInt(window.prompt("Qual e a quantidade?"))
+const peso = Number.parseFloat(window.prompt("Qual e o peso do produto?"))
 
-    let total = preco * quantidade
+const total = preco * quantidade
 
-    let totalFormatado = total.toLocaleString("pt-BR",{
-        style:"currency",
-        currency:"BRL"
-    })
+const precoFormatado = preco.toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL"
+})
 
-    window.alert(`Produto: ${produto}
-                  Preço: ${preco.toLocaleString("pt-BR",{
-                    style:"currency",
-                    currency:"BRL"
-                  })}
-                  Quantidade: ${quantidade}
-                  Peso: ${peso}
-                  Total da compra:${totalFormatado}
-        `)
+const totalFormatado = total.toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL"
+})
 
-    console.log(`Produto: ${produto}
-                 Preço: R$ ${preco}
-                 Quantidade: ${quantidade}
-                 Peso: ${peso}
-                 Total da compra: R$ ${totalFormatado}
-                 `)
+window.alert(`
+Produto: ${produto}
+Preco: ${precoFormatado}
+Quantidade: ${quantidade}
+Peso: ${peso}
+Total da compra: ${totalFormatado}
+`)
 
-                // Convertendo números em texto
-                 let idade = 21
-                 let idadetexto = String(idade)
-                 console.log("idadetexto")
-                 console.log(typeof idadetexto)*/
+console.log(`
+Produto: ${produto}
+Preco: ${precoFormatado}
+Quantidade: ${quantidade}
+Peso: ${peso}
+Total da compra: ${totalFormatado}
+`)
+*/
 
+// EXEMPLO 02 — Converter numero em texto
+// Objetivo: converter uma idade para string e conferir o resultado.
+
+/*
+const idade = 21
+const idadeTexto = String(idade)
+
+console.log(idadeTexto)
+console.log(typeof idadeTexto)
+*/
+
+// CONCEITOS IMPORTANTES
+// Number() converte um valor para numero.
+// Number.parseInt() converte para numero inteiro.
+// Number.parseFloat() converte para numero decimal.
+// String() converte um valor para texto.
+// toLocaleString() formata um valor conforme a localidade.
