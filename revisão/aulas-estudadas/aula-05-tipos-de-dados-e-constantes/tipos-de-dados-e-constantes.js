@@ -1,48 +1,57 @@
-// AULA 05 — Tipos de dados, typeof, let e const
-// Exemplos: texto, número, booleano, undefined, null e constantes.
+// ============================================================
+// AULA 05 — TIPOS DE DADOS E CONSTANTES
+// Conteúdo: string, number, boolean, undefined, null, typeof,
+// let e const.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Declara dados de varios tipos e verifica cada tipo com typeof.
+// EXEMPLO 01 — Identificar tipos de dados
+// Objetivo: declarar valores diferentes e consultar seus tipos.
 
-/*let nome = 'Anailson DJB'
-let idade = 21
-let curso = 'ADS'
-let estudando = true
-let telefone 
-let email = null
+/*
+const nome = "Anailson DJB"
+const idade = 21
+const curso = "ADS"
+const estudando = true
+let telefone
+const email = null
 
 console.log(typeof nome)
 console.log(typeof idade)
 console.log(typeof curso)
 console.log(typeof estudando)
 console.log(typeof telefone)
-console.log(typeof email)*/
+console.log(typeof email)
+*/
 
-// EXEMPLO 02
-// Descricao: Imprime dados de um produto e verifica seus tipos.
+// EXEMPLO 02 — Dados de um produto
+// Objetivo: exibir informações e verificar os tipos armazenados.
 
-/*let preco = 49.90
-let produto = "Teclado"
-let disponivel = true
+/*
+const preco = 49.90
+const produto = "Teclado"
+const disponivel = true
 
-console.log(preco)
 console.log(produto)
+console.log(preco)
 console.log(disponivel)
 
-console.log(typeof preco)
 console.log(typeof produto)
-console.log(typeof disponivel)*/
+console.log(typeof preco)
+console.log(typeof disponivel)
+*/
 
-// EXEMPLO 03
-// Descricao: Altera o preco com let e mantem o nome declarado com const.
+// EXEMPLO 03 — Diferença entre let e const
+// Objetivo: demonstrar que uma variável let pode receber outro valor.
 
-/*const nome = 'Anailson DJB'
+/*
+const nome = "Anailson DJB"
 let preco = 100
+
 preco = 80
 
 console.log(nome)
-console.log(preco)*/
+console.log(preco)
+*/
 
-
-// ============================================================
+// Observação: typeof null retorna "object" por uma particularidade
+// histórica do JavaScript. O valor null representa ausência intencional.
