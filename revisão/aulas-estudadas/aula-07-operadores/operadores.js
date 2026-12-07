@@ -1,66 +1,89 @@
-// AULA 07 — Operadores aritméticos, de atribuição e comparação
-// Exemplos: contas, incremento, atribuição composta e igualdade.
+// ============================================================
+// AULA 07 — OPERADORES JAVASCRIPT
+// Conteúdo: operadores aritméticos, incremento, atribuição,
+// comparação e precedência.
 // ============================================================
 
-// EXEMPLO 01
-// Descricao: Testa soma, subtracao, multiplicacao, divisao, potencia e resto.
+// EXEMPLO 01 — Operadores aritméticos
+// Objetivo: realizar operações matemáticas com dois números.
 
-/*let n1 = 20
-let n2 = 6
-console.log(n1 + n2)
-console.log(n1 - n2)
-console.log(n1 * n2)
-console.log(n1 / n2)
-console.log(n1 ** n2)
-console.log(n1 % n2)*/
+/*
+const numero1 = 20
+const numero2 = 6
 
-// EXEMPLO 02
-// Descricao: Incrementa e decrementa o estoque.
+console.log("Soma:", numero1 + numero2)
+console.log("Subtração:", numero1 - numero2)
+console.log("Multiplicação:", numero1 * numero2)
+console.log("Divisão:", numero1 / numero2)
+console.log("Potência:", numero1 ** numero2)
+console.log("Resto:", numero1 % numero2)
+*/
 
-/*let estoque = 10
+// EXEMPLO 02 — Incremento e decremento
+// Objetivo: observar o valor aumentar e diminuir uma unidade.
+
+/*
+let estoque = 10
+
 estoque++
+console.log("Após incrementar:", estoque)
+
 estoque--
-console.log(estoque)*/
+console.log("Após decrementar:", estoque)
+*/
 
-// EXEMPLO 03
-// Descricao: Atualiza o saldo usando atribuicoes compostas.
+// EXEMPLO 03 — Operadores de atribuição
+// Objetivo: atualizar o saldo utilizando atribuições compostas.
 
-/*let saldo = 500
+/*
+let saldo = 500
+
 saldo += 200
+console.log("Após adicionar 200:", saldo)
+
 saldo -= 100
+console.log("Após retirar 100:", saldo)
+
 saldo *= 2
+console.log("Após multiplicar por 2:", saldo)
+
 saldo /= 2
-console.log(saldo)*/
+console.log("Após dividir por 2:", saldo)
+*/
 
-// EXEMPLO 04
-// Descricao: Compara dois numeros usando maior, menor e igual.
+// EXEMPLO 04 — Operadores relacionais
+// Objetivo: comparar dois números e obter valores booleanos.
 
-/*let n1 = 15
-let n2 = 10
-console.log(n1 > n2)
-console.log(n1 < n2)
-console.log(n1 >= n2)
-console.log(n1 == n2)
-console.log(n1 != n2)*/
+/*
+const numero1 = 15
+const numero2 = 10
 
-// EXEMPLO 05
-// Descricao: Compara igualdade simples e estrita entre numero e texto.
+console.log(numero1 > numero2)
+console.log(numero1 < numero2)
+console.log(numero1 >= numero2)
+console.log(numero1 <= numero2)
+console.log(numero1 === numero2)
+console.log(numero1 !== numero2)
+*/
 
-/*let idade = 20
-let texto = "20"
-console.log(idade == texto)
-console.log(idade === texto)
-console.log(idade != texto)
-console.log(idade !== texto) */
+// EXEMPLO 05 — Igualdade simples e estrita
+// Objetivo: observar a diferença entre == e ===.
 
-// EXEMPLO 06
-// Descricao: Compara a precedencia das operacoes com e sem parenteses.
+/*
+const idade = 20
+const idadeTexto = "20"
 
-/*console.log(10 + 5 * 2)
+console.log(idade == idadeTexto)
+console.log(idade === idadeTexto)
+*/
+
+// EXEMPLO 06 — Ordem de precedência
+// Objetivo: comparar resultados com e sem parênteses.
+
+/*
+console.log(10 + 5 * 2)
 console.log((10 + 5) * 2)
 console.log(20 - 4 / 2)
 console.log((20 - 4) / 2)
-console.log(2 ** 3 + 5)*/
-
-
-// ============================================================
+console.log(2 ** 3 + 5)
+*/
