@@ -1,17 +1,25 @@
-// DESAFIO 07 | EXEMPLO 01
-// Descricao: calcula subtotal e aplica desconto com valor minimo e cupom.
+// ============================================================
+// DESAFIO 07 — DESCONTO POR SUBTOTAL E CUPOM
+// Conteúdo: multiplicação, cálculo percentual e operador &&.
 // ============================================================
 
+// EXEMPLO 01 — Calcular subtotal e aplicar desconto
+// Objetivo: aplicar 10% de desconto quando o subtotal for de
+// R$ 100 ou mais e o cliente possuir cupom.
 
-            /*let produto = Number(window.prompt("Qual o preço do produto?"))
-            let compra = Number(window.prompt("Quantas unidades são?"))
-            let cliente = window.confirm("Possui cupom?")
+/*
+const preco = Number(window.prompt("Qual é o preço do produto?"))
+const quantidade = Number(window.prompt("Quantas unidades são?"))
+const possuiCupom = window.confirm("Você possui cupom?")
 
-            let subtotal = produto * compra
-            const desconto = subtotal >= 100 && cliente ? (subtotal * 10) /100 :0
-            const total = subtotal - desconto
+const subtotal = preco * quantidade
+const temDesconto = subtotal >= 100 && possuiCupom
+const desconto = temDesconto ? subtotal * 0.10 : 0
+const total = subtotal - desconto
 
-            window.alert(`Subtotal: ${subtotal} Desconto: ${desconto} Total: ${total}`)*/
-
-
-// ============================================================
+window.alert(`
+Subtotal: R$ ${subtotal.toFixed(2)}
+Desconto: R$ ${desconto.toFixed(2)}
+Total: R$ ${total.toFixed(2)}
+`)
+*/
