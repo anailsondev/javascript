@@ -3,14 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Revisão 10 — Eventos DOM</title>
+    <title>Revisao 10 — Eventos e entrada de texto</title>
     <script src="eventos-dom.js" defer></script>
 </head>
 <body>
     <main>
-        <h1>Revisão 10 — Eventos DOM</h1>
-        <p>Interaja com a área abaixo para testar os eventos do mouse e do teclado.</p>
-        <div id="area" tabindex="0">Interaja comigo!</div>
+        <h1>Eventos e entrada de texto</h1>
+
+        <section>
+            <h2>Eventos do mouse</h2>
+            <div id="area" tabindex="0">Interaja comigo!</div>
+        </section>
+
+        <section>
+            <h2>Entrada de texto</h2>
+            <label for="nome">Seu nome:</label>
+            <input type="text" id="nome">
+            <button id="botaoLimpar" type="button">Limpar</button>
+            <p id="resultado">Seu nome aparecera aqui.</p>
+        </section>
+
+        <section>
+            <h2>Eventos do teclado</h2>
+            <label for="campoTeclado">Digite para testar as teclas:</label>
+            <input type="text" id="campoTeclado">
+        </section>
     </main>
 </body>
 </html>
