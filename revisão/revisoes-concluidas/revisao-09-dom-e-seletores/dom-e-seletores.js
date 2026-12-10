@@ -1,74 +1,32 @@
 // ============================================================
 // REVISAO 09 — DOM E SELETORES
-// Conteudo: selecionar elementos HTML e alterar conteudo e estilo.
+//
+// Nesta aula aprendemos:
+//
+// DOM: permite acessar e modificar elementos HTML.
+// getElementById(): seleciona pelo ID.
+// getElementsByTagName(): seleciona pela tag.
+// getElementsByName(): seleciona pelo atributo name.
+// getElementsByClassName(): seleciona pela classe.
+// querySelector(): seleciona o primeiro elemento correspondente.
+// querySelectorAll(): seleciona todos os elementos correspondentes.
+// textContent: altera o conteudo textual.
+// innerHTML: permite inserir conteudo HTML.
+// style: permite alterar estilos pelo JavaScript.
 // ============================================================
 
-// EXEMPLO 01 — Selecionar pelo ID
-// Objetivo: localizar um elemento pelo atributo id e alterar o texto.
-
-/*
 const titulo = document.getElementById("titulo")
-titulo.textContent = "Hello World"
-*/
-
-// EXEMPLO 02 — Selecionar pela tag
-// Objetivo: localizar os paragrafos e alterar o primeiro.
-
-/*
 const paragrafos = document.getElementsByTagName("p")
-paragrafos[0].textContent = "Descricao"
-*/
-
-// EXEMPLO 03 — Selecionar pelo atributo name
-// Objetivo: localizar um campo pelo atributo name e alterar seu valor.
-
-/*
-const camposUsuario = document.getElementsByName("usuario")
-camposUsuario[0].value = "JavaScript"
-*/
-
-// EXEMPLO 04 — Selecionar pela classe
-// Objetivo: localizar elementos pela classe produto.
-
-/*
-const produtos = document.getElementsByClassName("produto")
-produtos[0].textContent = "Produto atualizado"
-*/
-
-// EXEMPLO 05 — Utilizar querySelector()
-// Objetivo: selecionar o primeiro elemento que corresponde ao seletor.
-
-/*
-const primeiroProduto = document.querySelector(".produto")
-primeiroProduto.textContent = "Selecionado com querySelector()"
-*/
-
-// EXEMPLO 06 — Utilizar querySelectorAll()
-// Objetivo: selecionar todos os elementos e alterar o segundo.
-
-/*
-const listaProdutos = document.querySelectorAll(".produto")
-listaProdutos[1].textContent = "Selecionado com querySelectorAll()"
-*/
-
-// EXEMPLO 07 — Utilizar innerHTML
-// Objetivo: inserir uma marcacao HTML dentro do elemento.
-
-/*
+const campoUsuario = document.getElementsByName("usuario")
+const textos = document.getElementsByClassName("texto")
+const primeiroTexto = document.querySelector(".texto")
+const todosTextos = document.querySelectorAll(".texto")
 const resultado = document.getElementById("resultado")
-resultado.innerHTML = "<strong>Hello World</strong>"
-*/
 
-// EXEMPLO 08 — Alterar o estilo
-// Objetivo: mudar a cor do titulo usando style.
-
-/*
-const titulo = document.getElementById("titulo")
-titulo.style.color = "blue"
-*/
-
-// CONCEITOS IMPORTANTES
-// textContent trabalha com texto.
-// innerHTML interpreta a marcacao HTML informada.
-// Colecoes retornadas por alguns seletores usam indice inicial 0.
-// Ative um exemplo por vez para comparar os seletores.
+titulo.textContent = "Minha apresentacao com JavaScript"
+paragrafos[0].textContent = "Estou estudando desenvolvimento web."
+campoUsuario[0].value = "Anailson DJB"
+textos[1].textContent = "Este paragrafo foi selecionado pela classe."
+primeiroTexto.style.color = "blue"
+todosTextos[1].style.fontWeight = "bold"
+resultado.innerHTML = "Aprendendo <strong>DOM</strong> com JavaScript!"
