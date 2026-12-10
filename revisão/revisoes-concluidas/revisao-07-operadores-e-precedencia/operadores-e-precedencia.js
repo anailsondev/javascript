@@ -1,84 +1,41 @@
 // ============================================================
-// REVISAO 07 — OPERADORES E PRECEDENCIA
-// Conteudo: operadores aritmeticos, incremento, atribuicao,
-// relacionais e ordem de precedencia.
+// REVISAO 07 — OPERADORES
+//
+// Nesta aula aprendemos:
+//
+// Aritmeticos: +, -, *, /, ** e %.
+// Incremento e decremento: ++ e --.
+// Atribuicao: =, +=, -=, *= e /=.
+// Relacionais: >, <, >=, <=, === e !==.
+// Igualdade: == compara valores com conversao de tipo.
+// Igualdade estrita: === compara valor e tipo.
+// Precedencia: define a ordem das operacoes.
 // ============================================================
 
-// EXEMPLO 01 — Operadores aritmeticos
-// Objetivo: realizar operacoes matematicas com dois numeros.
+const preco = 50
+const quantidade = 3
+let estoque = 10
 
-/*
-const n1 = 10
-const n2 = 9
+const subtotal = preco * quantidade
+const desconto = 20
+const total = subtotal - desconto
 
-console.log("Soma:", n1 + n2)
-console.log("Multiplicacao:", n1 * n2)
-console.log("Subtracao:", n1 - n2)
-console.log("Divisao:", n1 / n2)
-console.log("Resto:", n1 % n2)
-console.log("Potencia:", n1 ** n2)
-*/
+estoque--
+estoque += 2
 
-// EXEMPLO 02 — Incremento e decremento
-// Objetivo: observar o contador aumentar e diminuir uma unidade.
+console.log("Subtotal:", subtotal)
+console.log("Desconto:", desconto)
+console.log("Total:", total)
+console.log("Estoque atualizado:", estoque)
 
-/*
-let contador = 1
+console.log("Total maior que 100:", total > 100)
+console.log("Estoque disponivel:", estoque > 0)
+console.log("Preco igual a 50:", preco === 50)
+console.log("Preco diferente de 40:", preco !== 40)
 
-contador++
-console.log("Depois do incremento:", contador)
+console.log("Igualdade simples:", 50 == "50")
+console.log("Igualdade estrita:", 50 === "50")
 
-contador--
-console.log("Depois do decremento:", contador)
-*/
-
-// EXEMPLO 03 — Operadores de atribuicao
-// Objetivo: atualizar o saldo usando atribuicoes compostas.
-
-/*
-let saldo = 500
-
-saldo += 200
-saldo -= 150
-saldo *= 2
-saldo /= 5
-
-console.log(saldo)
-*/
-
-// EXEMPLO 04 — Operadores relacionais
-// Objetivo: comparar dois numeros e obter resultados booleanos.
-
-/*
-const n1 = 10
-const n2 = 7
-
-console.log(n1 > n2)
-console.log(n1 < n2)
-console.log(n1 >= n2)
-console.log(n1 <= n2)
-console.log(n1 == n2)
-console.log(n1 === n2)
-console.log(n1 != n2)
-console.log(n1 !== n2)
-
-console.log(10 == "10")
-console.log(10 === "10")
-*/
-
-// EXEMPLO 05 — Ordem de precedencia
-// Objetivo: observar como os parenteses alteram a ordem do calculo.
-
-/*
-const n1 = 12
-const n2 = 4
-const n3 = 6
-
-const resultado1 = n1 * n2 + n3
-const resultado2 = n1 * (n2 + n3)
-
-console.log(resultado1)
-console.log(resultado2)
-*/
-
-// DICA: use === e !== quando quiser comparar valor e tipo.
+console.log("Sem parenteses:", 10 + 5 * 2)
+console.log("Com parenteses:", (10 + 5) * 2)
+console.log("Resto da divisao:", total % 2)
