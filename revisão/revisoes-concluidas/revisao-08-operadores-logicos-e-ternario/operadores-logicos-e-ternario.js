@@ -1,39 +1,31 @@
 // ============================================================
 // REVISAO 08 — OPERADORES LOGICOS E TERNARIO
-// Conteudo: && (E), || (OU), ! (NAO) e operador ternario.
+//
+// Nesta aula aprendemos:
+//
+// && (E): as duas condicoes precisam ser verdadeiras.
+// || (OU): pelo menos uma condicao precisa ser verdadeira.
+// ! (NAO): inverte um valor booleano.
+// !!: converte um valor para seu equivalente booleano.
+// Ternario: escolhe entre dois resultados conforme uma condicao.
 // ============================================================
 
-// EXEMPLO 01 — Operadores logicos
-// Objetivo: verificar condicoes usando &&, || e !.
+const idade = Number(window.prompt("Qual e a sua idade?"))
+const autorizado = window.confirm("Voce possui autorizacao?")
 
-/*
-const idade = 17
-const autorizado = false
-const ativo = true
-const bloqueado = false
+const maiorDeIdade = idade >= 18
+const podeParticipar = maiorDeIdade || autorizado
+const dentroDaFaixa = idade >= 18 && idade <= 60
 
-console.log(idade >= 18 && autorizado)
-console.log(autorizado || ativo)
-console.log(!bloqueado)
-*/
+const mensagem = podeParticipar
+    ? "Participacao permitida."
+    : "Participacao nao permitida."
 
-// EXEMPLO 02 — Operador ternario
-// Objetivo: escolher uma mensagem de acordo com a condicao.
+console.log("Maior de idade:", maiorDeIdade)
+console.log("Possui autorizacao:", autorizado)
+console.log("Pode participar:", podeParticipar)
+console.log("Dentro da faixa de idade:", dentroDaFaixa)
+console.log("Nao possui autorizacao:", !autorizado)
+console.log("Autorizacao em boolean:", !!autorizado)
 
-/*
-const idade = 17
-const autorizado = false
-
-const mensagem = idade >= 18 && autorizado
-    ? "Acesso permitido"
-    : "Acesso negado"
-
-console.log(mensagem)
-*/
-
-// CONCEITOS IMPORTANTES
-// && (E): todas as condicoes precisam ser verdadeiras.
-// || (OU): pelo menos uma condicao precisa ser verdadeira.
-// ! (NAO): inverte o valor booleano.
-// Ternario: escolhe um entre dois resultados usando
-// a estrutura condicao ? valorSeVerdadeiro : valorSeFalso.
+window.alert(mensagem)
