@@ -3,24 +3,26 @@
 // Conteudo: if, else if e else.
 // ============================================================
 
-// EXEMPLO 01 — Classificar uma nota
-// Objetivo: exibir uma mensagem conforme a nota informada.
+// NESTA AULA APRENDEMOS
+// if: executa um bloco quando a condicao e verdadeira.
+// else if: permite testar uma nova condicao.
+// else: executa quando nenhuma das condicoes anteriores e verdadeira.
 
-/*
-const nota = 8
+// EXERCICIO — Situacao do estudante
+// Receba o nome e a nota de um estudante e informe sua situacao.
+
+const nome = prompt("Digite o nome do estudante:")
+const nota = Number(prompt("Digite a nota do estudante:"))
+
+console.log("Estudante: " + nome)
+console.log("Nota: " + nota)
 
 if (nota >= 9) {
-    console.log("Excelente")
+    console.log("Situacao: Excelente")
 } else if (nota >= 7) {
-    console.log("Aprovado")
+    console.log("Situacao: Aprovado")
+} else if (nota >= 5) {
+    console.log("Situacao: Recuperacao")
 } else {
-    console.log("Reprovado")
+    console.log("Situacao: Reprovado")
 }
-*/
-
-// CONCEITOS IMPORTANTES
-// if: executa um bloco quando a condicao e verdadeira.
-// else if: testa outra condicao quando a anterior e falsa.
-// else: executa quando nenhuma das condicoes anteriores e verdadeira.
-//
-// Ative o exemplo para testar diferentes valores para a variavel nota.
