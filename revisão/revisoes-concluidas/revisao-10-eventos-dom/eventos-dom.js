@@ -1,78 +1,63 @@
 // ============================================================
-// REVISAO 10 — EVENTOS DOM
-// Conteudo: addEventListener() e eventos de mouse e teclado.
+// REVISAO 10 — EVENTOS E ENTRADA DE TEXTO
+//
+// Nesta aula aprendemos:
+//
+// addEventListener(): registra eventos nos elementos.
+// click: detecta o clique.
+// mouseenter: detecta a entrada do mouse.
+// mouseout: detecta a saida do mouse.
+// mousemove: detecta o movimento do mouse.
+// mousedown: detecta quando o botao do mouse e pressionado.
+// mouseup: detecta quando o botao do mouse e solto.
+// input: detecta alteracoes no campo de texto.
+// keydown: detecta quando uma tecla e pressionada.
+// keyup: detecta quando uma tecla e solta.
 // ============================================================
 
-// EXEMPLO 01 — Evento mouseenter
-// Objetivo: executar uma funcao quando o mouse entrar na area.
-
-/*
 const area = document.getElementById("area")
+const campoNome = document.getElementById("nome")
+const resultado = document.getElementById("resultado")
+const botaoLimpar = document.getElementById("botaoLimpar")
+const campoTeclado = document.getElementById("campoTeclado")
 
 area.addEventListener("mouseenter", function () {
     area.textContent = "Voce entrou na area!"
 })
-*/
-
-// EXEMPLO 02 — Evento click
-// Objetivo: alterar o texto quando a area receber um clique.
-
-/*
-const area = document.getElementById("area")
 
 area.addEventListener("click", function () {
     area.textContent = "Voce clicou!"
 })
-*/
-
-// EXEMPLO 03 — Evento mouseout
-// Objetivo: detectar quando o mouse sair da area.
-
-/*
-const area = document.getElementById("area")
 
 area.addEventListener("mouseout", function () {
     area.textContent = "Voce saiu da area!"
 })
-*/
-
-// EXEMPLO 04 — Evento mousemove
-// Objetivo: detectar o movimento do mouse sobre a area.
-
-/*
-const area = document.getElementById("area")
 
 area.addEventListener("mousemove", function () {
-    area.textContent = "Voce moveu o mouse!"
+    console.log("Voce moveu o mouse!")
 })
-*/
-
-// EXEMPLO 05 — Eventos mousedown e mouseup
-// Objetivo: detectar quando o botao do mouse e pressionado e solto.
-
-/*
-const area = document.getElementById("area")
 
 area.addEventListener("mousedown", function () {
-    area.textContent = "Voce pressionou o botao do mouse!"
+    area.textContent = "Botao do mouse pressionado!"
 })
 
 area.addEventListener("mouseup", function () {
-    area.textContent = "Voce soltou o botao do mouse!"
+    area.textContent = "Botao do mouse solto!"
 })
-*/
 
-// EXEMPLO 06 — Evento keydown
-// Objetivo: detectar quando uma tecla e pressionada.
-
-/*
-document.addEventListener("keydown", function () {
-    const area = document.getElementById("area")
-    area.textContent = "Uma tecla foi pressionada!"
+campoNome.addEventListener("input", function () {
+    resultado.textContent = campoNome.value
 })
-*/
 
-// CONCEITO IMPORTANTE
-// addEventListener() registra uma funcao para ser executada
-// quando determinado evento acontece.
-// Ative um exemplo por vez para observar cada evento.
+campoTeclado.addEventListener("keydown", function () {
+    console.log("Uma tecla foi pressionada!")
+})
+
+campoTeclado.addEventListener("keyup", function () {
+    console.log("Uma tecla foi solta!")
+})
+
+botaoLimpar.addEventListener("click", function () {
+    campoNome.value = ""
+    resultado.textContent = "Seu nome aparecera aqui."
+})
