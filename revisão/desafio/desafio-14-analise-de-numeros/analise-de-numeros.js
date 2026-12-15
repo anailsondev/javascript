@@ -12,11 +12,15 @@ for (let i = 0; i < 5; i++ ) {
 for (let i = 0; i < 5; i++){
     soma += numeros[i];
 
-    if(numero % 2 === 0){
-        console.log("par")
+    if(numeros[i] % 2 === 0){
+
         pares++
     }else{
-        console.log("impar")
+
         impares++
     }
 }
+console.log("Números:", numeros)
+console.log("Soma:", soma)
+console.log("Par:", pares)
+console.log("Impar:", impares)
