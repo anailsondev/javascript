@@ -7,7 +7,7 @@
 // Objetivo: calcular o subtotal e aplicar 10% de desconto
 // quando a compra atingir R$ 200.
 
-/*
+
 const nome = window.prompt("Qual é o seu nome?")
 const preco = Number(window.prompt("Qual é o valor do produto?"))
 const quantidade = Number(window.prompt("Quantas unidades são?"))
@@ -22,4 +22,4 @@ Subtotal: R$ ${subtotal.toFixed(2)}
 Desconto: R$ ${desconto.toFixed(2)}
 Total: R$ ${total.toFixed(2)}
 `)
-*/
+
